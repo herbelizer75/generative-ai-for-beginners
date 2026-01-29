@@ -1,0 +1,21 @@
+drop_folder: "OneDrive\\00_Inbox_AutoSort\\"
+allowed_extensions:
+  - .pdf
+  - .doc
+  - .docx
+  - .jpg
+  - .jpeg
+  - .png
+
+stability:
+  checks: 5
+  interval_seconds: 2
+
+retry:
+  max_attempts: 5
+  backoff_base_seconds: 2
+
+runs_dir: runs
+log_filename: watcher.log.jsonl
+ready_csv: ready.csv
+state_db: state/state.db
